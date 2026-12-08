@@ -1,0 +1,297 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #0b0f19;
+  color: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.header h1 span {
+  color: #f59e0b;
+}
+
+.header h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.header p {
+  color: #9ca3af;
+  margin: 8px 0 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Toolbar: filter + add button */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #111827;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+
+.filter-input,
+.add-form input,
+.add-form textarea {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #e5e7eb;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.filter-input {
+  width: 240px;
+}
+
+.filter-input:focus,
+.add-form input:focus,
+.add-form textarea:focus {
+  outline: none;
+  border-color: #f59e0b;
+}
+
+.filter-rate,
+.form-rate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9ca3af;
+}
+
+/* Stars */
+.stars {
+  display: inline-flex;
+}
+
+.star {
+  font-size: 1.3rem;
+  color: #4b5563;
+}
+
+.star.filled {
+  color: #f59e0b;
+}
+
+.stars.clickable .star {
+  cursor: pointer;
+  font-size: 1.6rem;
+  transition: transform 0.15s;
+}
+
+.stars.clickable .star:hover {
+  transform: scale(1.2);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background: #f59e0b;
+  color: #111827;
+}
+
+.btn-primary:hover {
+  background: #fbbf24;
+}
+
+.btn-secondary {
+  background: #374151;
+  color: #e5e7eb;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+/* Add movie form */
+.add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.add-form h2 {
+  margin: 0 0 5px;
+  font-size: 1.2rem;
+  color: #f59e0b;
+}
+
+.form-error {
+  color: #f87171;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Movie list */
+.count {
+  color: #9ca3af;
+  margin: 20px 0 10px;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.no-result {
+  text-align: center;
+  color: #9ca3af;
+  padding: 40px;
+}
+
+/* Movie card */
+.movie-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: #111827;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+}
+
+.movie-card:focus-visible {
+  outline: 2px solid #f59e0b;
+}
+
+.movie-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-info {
+  padding: 14px;
+}
+
+.movie-title {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.movie-description {
+  color: #9ca3af;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 8px 0 0;
+  /* Only the beginning of the description, the rest is on the details page */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+/* Details page */
+.details {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.details-content {
+  display: flex;
+  gap: 30px;
+  background: #111827;
+  padding: 24px;
+  border-radius: 14px;
+  margin: 20px 0 30px;
+}
+
+.details-poster {
+  width: 240px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.details-title {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.details h3 {
+  color: #f59e0b;
+}
+
+.details-description {
+  line-height: 1.7;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.details-trailer {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 14px;
+  background: #000;
+}
+
+@media (max-width: 600px) {
+  .details-content {
+    flex-direction: column;
+  }
+
+  .details-poster {
+    width: 100%;
+    max-width: 240px;
+    align-self: center;
+  }
+}
